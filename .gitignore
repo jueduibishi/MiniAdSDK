@@ -11,3 +11,5 @@ sdk/*.zip
 .swiftpm/configuration/
 .swiftpm/xcode/
 .build/
+release.sh
+localRelease.sh
