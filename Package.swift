@@ -10,8 +10,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "MiniSDKFramework",
-            url: "https://github.com/jueduibishi/MiniAdSDK/releases/download/0.7.807/MiniSDKFramework.xcframework.zip",
-            checksum: "64b4174fc4020f8b2745c116b73767fb0a890197c220100b03369723decce340"
+            url: "https://github.com/jueduibishi/MiniAdSDK/releases/download/0.7.905/MiniSDKFramework.xcframework.zip",
+            checksum: "4dcef80bad08f898086c3a796cf485c243dcbfda94c32d1150ee63b8636e475d"
         )
     ]
 )
